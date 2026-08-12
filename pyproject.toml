@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hangook-text-minjae-language-html"
+version = "0.1.0"
+description = "Hangook어 Text Minjae Language Html의 초기 인터프리터"
+requires-python = ">=3.10"
+
+[project.scripts]
+hangook-text-minjae-language-html = "hangook_text_minjae_language_html.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
