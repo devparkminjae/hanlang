@@ -1,0 +1,14 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+
+# Build and installed-package artifacts
+build/
+dist/
+*.egg-info/
+
+# Local environments and test files
+.venv/
+venv/
+.pytest_cache/
+.coverage
